@@ -1,14 +1,7 @@
 Nama: Adiva Raisa Inayah
 NIM: 2541919056
-Judul: Website Asrama UINSI
-# Website Pusat Informasi Asrama Ma'had Al-Jami'ah UINSI Samarinda
-
-Proyek Tugas Akhir (UAS) Pemrograman Web Dasar berbasis **PHP Native**, **CSS Murni**, dan **MySQL**.
-
-## Identitas Mahasiswa
-- **Nama:** [Isi Nama Lengkap Kamu]
-- **NIM:** [Isi NIM Kamu]
-- **Program Studi / Kelas:** [Isi Prodi/Kelas]
+SISTEM INFORMASI31
+Judul: Website Pusat Informasi Asrama Ma'had Al-Jami'ah UINSI Samarinda
 
 ## Fitur Utama
 - **Halaman Pengunjung (Visitor):** Beranda, Profil Ma'had, Informasi Asrama Putra & Putri (Galeri Lightbox & Jadwal), Berita & Kegiatan Dinamis, Informasi & Pengumuman, serta Kontak & Peta Lokasi.
