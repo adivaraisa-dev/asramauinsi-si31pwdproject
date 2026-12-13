@@ -1,6 +1,6 @@
 Nama: Adiva Raisa Inayah
 NIM: 2541919056
-SISTEM INFORMASI31
+SISTEM INFORMASI31 
 Judul: Website Pusat Informasi Asrama Ma'had Al-Jami'ah UINSI Samarinda
 
 ## Fitur Utama
