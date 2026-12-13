@@ -1,0 +1,188 @@
+/* === STYLE DASAR ADMIN === */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Trebuchet MS", sans-serif;
+  margin: 0;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Navbar Admin */
+.admin-nav {
+  background: #163322;
+  color: #ffffff;
+  padding: 16px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #e0b144;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 16px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.admin-nav a:hover {
+  color: #e0b144;
+}
+
+.admin-nav a.logout {
+  background: #dc2626;
+  padding: 6px 14px;
+  border-radius: 5px;
+  color: #ffffff;
+}
+
+/* Kontainer & Kartu */
+.container {
+  max-width: 1050px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+.card,
+.box {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 24px;
+  border-top: 4px solid #397540;
+}
+
+/* Form Input */
+label {
+  display: block;
+  font-weight: bold;
+  margin: 12px 0 6px 0;
+  color: #1e293b;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="file"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+button,
+.btn-tambah {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 18px;
+  background: #397540;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+button:hover,
+.btn-tambah:hover {
+  background: #265436;
+}
+
+/* Tabel Responsif */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th,
+td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: left;
+  font-size: 0.92rem;
+}
+
+th {
+  background: #163322;
+  color: #ffffff;
+}
+
+.btn-edit {
+  display: inline-block;
+  background: #d97706;
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+
+.btn-hapus {
+  display: inline-block;
+  background: #dc2626;
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+/* === RESPONSIF TABLET & HP (LEBAR <= 768px) === */
+@media (max-width: 768px) {
+  .admin-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 20px;
+  }
+
+  .admin-nav div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .admin-nav a {
+    margin-left: 0;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 0.88rem;
+  }
+
+  .container {
+    margin: 18px auto;
+    padding: 0 14px;
+  }
+
+  .card,
+  .box {
+    padding: 16px;
+  }
+
+  /* Tabel otomatis bisa di-scroll menyamping di HP agar tidak memotong layar */
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .cards {
+    grid-template-columns: 1fr !important;
+  }
+}
